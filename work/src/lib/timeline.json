@@ -1,0 +1,373 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 930,
+  "shots": [
+    {
+      "slot": "s01",
+      "from": 0,
+      "to": 144,
+      "face": {
+        "x": 540,
+        "y": 690,
+        "h": 400
+      },
+      "push": [
+        [
+          0,
+          1.0
+        ],
+        [
+          144,
+          1.055
+        ]
+      ]
+    },
+    {
+      "slot": "s02",
+      "from": 144,
+      "to": 252,
+      "face": {
+        "x": 540,
+        "y": 660,
+        "h": 420
+      },
+      "push": [
+        [
+          0,
+          1.03
+        ],
+        [
+          108,
+          1.085
+        ]
+      ]
+    },
+    {
+      "slot": "s03",
+      "from": 252,
+      "to": 294,
+      "face": {
+        "x": 540,
+        "y": 640,
+        "h": 520
+      },
+      "push": [
+        [
+          0,
+          1.04
+        ],
+        [
+          42,
+          1.06
+        ]
+      ]
+    },
+    {
+      "slot": "s04",
+      "from": 282,
+      "to": 372,
+      "face": {
+        "x": 540,
+        "y": 690,
+        "h": 430
+      },
+      "push": [
+        [
+          0,
+          1.0
+        ],
+        [
+          90,
+          1.045
+        ]
+      ]
+    },
+    {
+      "slot": "s05",
+      "from": 372,
+      "to": 432,
+      "face": {
+        "x": 540,
+        "y": 680,
+        "h": 450
+      },
+      "push": [
+        [
+          0,
+          1.02
+        ],
+        [
+          60,
+          1.05
+        ]
+      ]
+    },
+    {
+      "slot": "s06",
+      "from": 432,
+      "to": 540,
+      "face": {
+        "x": 540,
+        "y": 650,
+        "h": 560
+      },
+      "push": [
+        [
+          0,
+          1.03
+        ],
+        [
+          108,
+          1.1
+        ]
+      ]
+    },
+    {
+      "slot": "s07",
+      "from": 540,
+      "to": 588,
+      "face": {
+        "x": 540,
+        "y": 640,
+        "h": 540
+      },
+      "push": [
+        [
+          0,
+          1.05
+        ],
+        [
+          48,
+          1.07
+        ]
+      ]
+    },
+    {
+      "slot": "s08",
+      "from": 588,
+      "to": 690,
+      "face": {
+        "x": 540,
+        "y": 700,
+        "h": 400
+      },
+      "push": [
+        [
+          0,
+          1.0
+        ],
+        [
+          102,
+          1.05
+        ]
+      ]
+    },
+    {
+      "slot": "s09",
+      "from": 690,
+      "to": 768,
+      "face": {
+        "x": 540,
+        "y": 640,
+        "h": 520
+      },
+      "push": [
+        [
+          0,
+          1.05
+        ],
+        [
+          78,
+          1.09
+        ]
+      ]
+    },
+    {
+      "slot": "s10",
+      "from": 768,
+      "to": 870,
+      "face": {
+        "x": 540,
+        "y": 640,
+        "h": 560
+      },
+      "push": [
+        [
+          0,
+          1.06
+        ],
+        [
+          102,
+          1.1
+        ]
+      ]
+    },
+    {
+      "slot": "s11",
+      "from": 870,
+      "to": 930,
+      "face": {
+        "x": 540,
+        "y": 900,
+        "h": 250
+      },
+      "push": [
+        [
+          0,
+          1.06
+        ],
+        [
+          60,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "at": 0,
+      "kind": "cut"
+    },
+    {
+      "at": 144,
+      "kind": "cut"
+    },
+    {
+      "at": 252,
+      "kind": "cut"
+    },
+    {
+      "at": 288,
+      "kind": "blur",
+      "frames": 12,
+      "max": 16
+    },
+    {
+      "at": 372,
+      "kind": "cut"
+    },
+    {
+      "at": 432,
+      "kind": "cut"
+    },
+    {
+      "at": 540,
+      "kind": "cut"
+    },
+    {
+      "at": 588,
+      "kind": "whip",
+      "frames": 12,
+      "blur": 18,
+      "slide": 54
+    },
+    {
+      "at": 690,
+      "kind": "cut"
+    },
+    {
+      "at": 768,
+      "kind": "cut"
+    },
+    {
+      "at": 870,
+      "kind": "cut"
+    }
+  ],
+  "captions": [
+    {
+      "from": 0,
+      "to": 81,
+      "lines": [
+        "Which authority will sit",
+        "in judgment of my son’s claim"
+      ]
+    },
+    {
+      "from": 81,
+      "to": 150,
+      "lines": [
+        "on his own inheritance?"
+      ]
+    },
+    {
+      "from": 156,
+      "to": 222,
+      "lines": [
+        "That’ll be mine."
+      ]
+    },
+    {
+      "from": 294,
+      "to": 378,
+      "lines": [
+        "You ruled this realm",
+        "in all but name"
+      ]
+    },
+    {
+      "from": 378,
+      "to": 450,
+      "lines": [
+        "while my father lay ill."
+      ]
+    },
+    {
+      "from": 456,
+      "to": 522,
+      "lines": [
+        "How did you bear it?"
+      ]
+    },
+    {
+      "from": 594,
+      "to": 672,
+      "lines": [
+        "It’s not the king",
+        "who sits the Iron Throne"
+      ]
+    },
+    {
+      "from": 672,
+      "to": 738,
+      "lines": [
+        "these days, consister."
+      ]
+    },
+    {
+      "from": 772,
+      "to": 846,
+      "lines": [
+        "It’s a queen."
+      ],
+      "punch": true
+    }
+  ],
+  "flashes": [
+    {
+      "at": 770,
+      "frames": 5,
+      "color": "#fff6e6",
+      "max": 0.55
+    },
+    {
+      "at": 288,
+      "frames": 3,
+      "color": "#ffffff",
+      "max": 0.18
+    }
+  ],
+  "grade": {
+    "brightness": 1.02,
+    "contrast": 1.07,
+    "saturate": 1.06,
+    "sepia": 0.05,
+    "hue": -4,
+    "warm": 0.16,
+    "cool": 0.12,
+    "vignette": 0.42,
+    "grain": 0.11
+  }
+}

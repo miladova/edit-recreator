@@ -1,0 +1,20 @@
+{
+  "name": "rhaenyra-edit-recreation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render Edit out/edit.mp4 --codec=h264 --crf=18",
+    "render:animatic": "remotion render Edit out/animatic.mp4 --codec=h264 --crf=18",
+    "still": "remotion still Edit",
+    "studio": "remotion studio"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549",
+    "@fontsource/cormorant-garamond": "^5.3.1"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.549"
+  }
+}

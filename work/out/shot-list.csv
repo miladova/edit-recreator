@@ -1,0 +1,12 @@
+shot,in_frame,out_frame,in_tc,out_tc,dur_s,face_h,push,transition_in,captions
+s01,0,144,00:00:00,00:04:24,4.8,400,1.0→1.055,cut,Which authority will sit / in judgment of my son’s claim | on his own inheritance?
+s02,144,252,00:04:24,00:08:12,3.6,420,1.03→1.085,cut,on his own inheritance? | That’ll be mine.
+s03,252,294,00:08:12,00:09:24,1.4,520,1.04→1.06,cut,
+s04,282,372,00:09:12,00:12:12,3.0,430,1.0→1.045,blur,You ruled this realm / in all but name
+s05,372,432,00:12:12,00:14:12,2.0,450,1.02→1.05,cut,You ruled this realm / in all but name | while my father lay ill.
+s06,432,540,00:14:12,00:18:00,3.6,560,1.03→1.1,cut,while my father lay ill. | How did you bear it?
+s07,540,588,00:18:00,00:19:18,1.6,540,1.05→1.07,cut,
+s08,588,690,00:19:18,00:23:00,3.4,400,1.0→1.05,whip,"It’s not the king / who sits the Iron Throne | these days, consister."
+s09,690,768,00:23:00,00:25:18,2.6,520,1.05→1.09,cut,"these days, consister. | It’s a queen."
+s10,768,870,00:25:18,00:29:00,3.4,560,1.06→1.1,cut,It’s a queen.
+s11,870,930,00:29:00,00:31:00,2.0,250,1.06→1.0,cut,

@@ -1,0 +1,36 @@
+{
+  "composition": "Edit",
+  "entry": "src/index.ts",
+  "reference": "../../reference/ref.mp4",
+  "offset": 0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationFrames": 930,
+  "props": { "variant": "original" },
+  "python": ".venv/bin/python",
+  "slots": {
+    "s01": { "src": "pack.mp4", "start": 0, "dur": 4.8, "cut": false },
+    "s02": { "src": "pack.mp4", "start": 0, "dur": 3.6, "cut": false },
+    "s03": { "src": "pack.mp4", "start": 0, "dur": 1.2, "cut": false },
+    "s04": { "src": "pack.mp4", "start": 0, "dur": 2.8, "cut": false },
+    "s05": { "src": "pack.mp4", "start": 0, "dur": 2.0, "cut": false },
+    "s06": { "src": "pack.mp4", "start": 0, "dur": 3.6, "cut": false },
+    "s07": { "src": "pack.mp4", "start": 0, "dur": 1.6, "cut": false },
+    "s08": { "src": "pack.mp4", "start": 0, "dur": 3.4, "cut": false },
+    "s09": { "src": "pack.mp4", "start": 0, "dur": 2.6, "cut": false },
+    "s10": { "src": "pack.mp4", "start": 0, "dur": 3.4, "cut": false },
+    "s11": { "src": "pack.mp4", "start": 0, "dur": 2.0, "cut": false }
+  },
+  "textChecks": [
+    ["Which authority", 0],
+    ["in judgment", 81],
+    ["That\u2019ll be mine", 156],
+    ["You ruled this realm", 294],
+    ["while my father lay ill", 378],
+    ["How did you bear it", 456],
+    ["It\u2019s not the king", 594],
+    ["these days, consister", 672],
+    ["It\u2019s a queen", 772]
+  ]
+}
